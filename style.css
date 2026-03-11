@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    line-height: 1.4;
+}
+
+.container {
+    background-color: white;
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid #333;
+    padding: 20px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+
+/* Blog Card Border Box */
+.blog-card {
+    border: 1px solid #999;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.blog-card p {
+    margin-bottom: 15px;
+}
+
+/* Links */
+.link {
+    color: #000;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+/* Image Styles */
+.image-section {
+    margin-bottom: 25px;
+}
+
+.image-container img {
+    width: 70%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Trivia List Styles */
+.trivia-section ol {
+    padding-left: 25px;
+}
+
+.trivia-section li {
+    margin-bottom: 8px;
+}
